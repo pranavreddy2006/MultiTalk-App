@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MultiTalk Avatars</title>
+  <link rel="stylesheet" href="../src/index.css">
+  <!-- Three.js CDN for 3D previews -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.162.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.162.0/examples/js/loaders/GLTFLoader.js"></script>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>🎭 MultiTalk</h1>
+      <p>Create lifelike conversations</p>
+    </header>
+
+    <!-- Text Prompt -->
+    <div class="card prompt-card">
+      <label>📝 Instruction / Dialogue</label>
+      <textarea id="textPrompt" rows="4" placeholder="e.g. Speaker 1 interrupts with surprise, zoom on Speaker 2..."></textarea>
+    </div>
+
+    <!-- Number of Speakers -->
+    <div class="card select-card">
+      <label>🎤 Number of Speakers</label>
+      <select id="speakerCount">
+        <option value="1">1 Speaker</option>
+        <option value="2">2 Speakers</option>
+        <option value="3">3 Speakers</option>
+      </select>
+    </div>
+
+    <!-- Speakers container -->
+    <div id="speakersContainer" class="speakers-grid"></div>
+
+    <!-- Generate button -->
+    <div class="generate-section">
+      <button id="generateBtn">🚀 Generate MultiTalk Scene</button>
+    </div>
+  </div>
+
+  <script type="module" src="../src/index.js"></script>
+</body>
+</html>
